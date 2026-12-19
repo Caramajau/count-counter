@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="EditModeTests.csproj" />
+  <Project Path="GameSystems.csproj" />
+</Solution>
